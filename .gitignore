@@ -1,0 +1,4 @@
+﻿*.zip
+_build/.uploaded.json
+Thumbs.db
+.DS_Store
